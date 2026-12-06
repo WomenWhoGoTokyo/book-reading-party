@@ -26,5 +26,5 @@ https://github.com/mi-bear/yzma-handson
 
 ## 次回
 
-- 2026-11-21 (土) 10:00
+- 2026-12-06 (日) 10:00
 - RedHat AI 推論 を読む
